@@ -154,3 +154,9 @@ What is special about using `README.Rmd` instead of just `README.md`? You can in
 You'll still need to render `README.Rmd` regularly, to keep `README.md` up-to-date.
 
 In that case, don't forget to commit and push the resulting figure files, so they display on GitHub!
+
+## Clinical Data Library: CDISC Pilot 01
+
+A curated CDISC Pilot 01 SDTM dataset package has been added at [`clinical-data-library/CDISC_Pilot`](clinical-data-library/CDISC_Pilot). It contains the original XPT files for AE, CM, DM, DS, EX, LB, MH, SV and VS, a dataset catalogue with source URLs and checksums, study notes, and an offline ZIP package.
+
+The files were downloaded from [CDISC's official pilot project repository](https://github.com/cdisc-org/sdtm-adam-pilot-project/tree/master/updated-pilot-submission-package/900172/m5/datasets/cdiscpilot01/tabulations/sdtm) on 2026-12-05. They are distributed with attribution under CDISC's [custom data terms](https://github.com/cdisc-org/sdtm-adam-pilot-project/blob/master/CDISC.Pilot%20Project%20Data.Website%20Disclaimer.v1.pdf). The terms prohibit fee-based distribution, redistribution without attribution to CDISC, and modifying or altering the data; CSV conversions are therefore omitted. See the package README and catalogue for details.
